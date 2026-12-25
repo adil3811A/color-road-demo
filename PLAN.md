@@ -63,7 +63,7 @@ flutter pub add flutter_scene:0.25.1 vector_math shared_preferences
 dart run flutter_scene:init --no-skills
 ```
 
-`init` adds the build hook, a `flutter_scene_generated/` folder and its asset line. The first run compiles the engine's shaders and **prints nothing while it works**. It took more than 2 minutes on the dev machine, so do not stop it early.
+`init` adds the build hook, a `flutter_scene_generated/` folder and its asset line. The first run compiles the engine's shaders and **prints nothing while it works**. In a trial on the dev machine it was still compiling after about 2 minutes, when the trial was stopped, so allow several minutes. Seeing it finish is part of milestone 0.
 
 Switch on Flutter GPU:
 
